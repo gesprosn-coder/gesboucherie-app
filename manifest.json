@@ -1,0 +1,15 @@
+{
+  "name": "GesBoucherie",
+  "short_name": "GesBoucherie",
+  "description": "Caisse et gestion de boucherie-charcuterie — GesPro Digital",
+  "lang": "fr",
+  "theme_color": "#B91C1C",
+  "background_color": "#F4F3EF",
+  "display": "standalone",
+  "orientation": "any",
+  "start_url": "./",
+  "scope": "./",
+  "icons": [
+    { "src": "./icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

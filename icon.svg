@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#B91C1C"/>
+  <!-- Couperet stylisé -->
+  <path d="M132 150h200a24 24 0 0 1 24 24v112a24 24 0 0 1-24 24H132a24 24 0 0 1-24-24V174a24 24 0 0 1 24-24z" fill="#F4F3EF"/>
+  <circle cx="300" cy="190" r="16" fill="#B91C1C"/>
+  <rect x="356" y="206" width="104" height="40" rx="20" fill="#14181F"/>
+  <text x="256" y="420" text-anchor="middle" font-family="Arial, sans-serif" font-size="72" font-weight="700" fill="#F4F3EF">GesB</text>
+</svg>
